@@ -1,4 +1,3 @@
-# Welcome
 Welcome to the documentation for the NASH video analytics solution.
 
 The NASH video analytics solution uses advanced analytics and machine learning technologies built on Azure, allowing you to take control of your video assets to accurately detect and track objects in motion, extract pattern-based insights, and more.
