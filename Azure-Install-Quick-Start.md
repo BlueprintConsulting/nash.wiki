@@ -8,13 +8,13 @@ Navigate to [Microsoft Azure Marketplace](https://azuremarketplace.microsoft.com
 ## Step 1: Basic Configuration Settings
  
 ### Subscription
-Select the desired Azure subscription to install NASH
+Select the desired Azure subscription to install NASH. For more information on Azure subscriptions, check out this [video tutorial](https://www.youtube.com/watch?v=0Jx_oftPCLY).
 
 ### Resource Group
-Create a new resource group or assign it to an existing one.
+Create a new resource group or assign it to an existing one. For more information on Azure resource groups, check out this [video tutorial](https://www.youtube.com/watch?v=favhwFCx2VU).
 
 ### Location
-Choose the location closest to your physical location
+Choose the location closest to your physical location. For more information on Azure locations, check out this [video tutorial](https://www.youtube.com/watch?v=ptbKhbZM16Q).
 ![](https://www.dropbox.com/s/5xt8fohprjserq9/Screen%20Shot%202020-06-08%20at%205.54.52%20PM.png?raw=1)
  
 ## Step 2: NASH Configuration
