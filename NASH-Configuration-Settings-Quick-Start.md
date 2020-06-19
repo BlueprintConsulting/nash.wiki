@@ -1,10 +1,10 @@
 ``In order to use NASH for video analysis you must configure the application by creating Azure Storage for analyzed videos, creating and connecting to a Databricks cluster for analysis jobs, and then set up Azure Active Directory to manage user access.
 
-The configuration parameters can be accessed via the **gear icon**
+The configuration parameters can be accessed via the **gear icon** in NASH
 
 ![Gear Icon](https://www.dropbox.com/s/khitk7y417vfng3/settings-icon.png?raw=1)
 
-and managed via the **Settings window**
+and managed via the **Settings window** in NASH
 
 ![Settings](https://www.dropbox.com/s/xgkiis5e9tcu2hy/quick-start-configuration.png?raw=1)
 
