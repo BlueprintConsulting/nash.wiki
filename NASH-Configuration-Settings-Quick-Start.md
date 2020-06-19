@@ -8,6 +8,8 @@ and managed via the **Settings window** in NASH
 
 ![Settings](https://www.dropbox.com/s/xgkiis5e9tcu2hy/quick-start-configuration.png?raw=1)
 
+
+
 ## Step 1: Create Azure Storage and configure Storage Settings in NASH
 
 ### Create
@@ -43,11 +45,12 @@ Access Key management is also necessary for a securely configured instance of NA
 ![API Key](https://www.dropbox.com/s/gx8kp1r1620lsrv/storage4.png?raw=1)
 
 
+
 ## Step 2: Create Azure Databricks Connection and configure Databricks Settings
 
 Azure Databricks allows for efficient video processing within NASH.
 
-### Create
+
 1. Sign into your Azure Portal account and create a new Azure Databricks service
 
 ![Create Databricks](https://www.dropbox.com/s/1ep5ix4hd8g5jln/databricks1.png?raw=1)
