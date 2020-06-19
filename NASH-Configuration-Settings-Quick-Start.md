@@ -1,4 +1,4 @@
-In order to use NASH for video analysis you must configure the application by creating Azure Storage for analyzed videos, creating and connecting to a Databricks cluster for analysis jobs, and then set up Azure Active Directory to manage user access.
+``In order to use NASH for video analysis you must configure the application by creating Azure Storage for analyzed videos, creating and connecting to a Databricks cluster for analysis jobs, and then set up Azure Active Directory to manage user access.
 
 The configuration parameters can be accessed via the **gear icon**
 
@@ -11,18 +11,18 @@ and managed via the **Settings window**
 ## Step 1: Create Azure Storage and configure Storage Settings in NASH
 
 ### Create
-Sign into your Azure Portal account and create a new general-purpose **Storage Account**
+1. Sign into your Azure Portal account and create a new general-purpose **Storage Account**
 
 ![create storage account](https://www.dropbox.com/s/xlledz2pmzxyl3t/storage1.png?raw=1)
 
-Fill out a new storage account form
-1. Select the **Subscription** in which to create the storage account
-2. Select or create a new **Resource Group**
-3. Enter a name for your storage account
-4. Select the **Location**
-5. For remaining fields keep the default options
+2. Fill out a new storage account form
+> * Select the **Subscription** in which to create the storage account
+> * Select or create a new **Resource Group**
+> * Enter a name for your storage account
+> * Select the **Location**
+> * For remaining fields keep the default options
 
-To finalize the creation of your storage account select **Review & Create**
+3. To finalize the creation of your storage account select **Review & Create**
 
 ![Review & Create](https://www.dropbox.com/s/wtmy6vp6bxfwj70/storage2.png?raw=1)
 
@@ -46,17 +46,51 @@ Access Key management is also necessary for a securely configured instance of NA
 ## Step 2: Create Azure Databricks Connection and configure Databricks Settings
 
 Azure Databricks allows for efficient video processing within NASH.
+
+### Create
 1. Sign into your Azure Portal account and create a new Azure Databricks service
 
 ![Create Databricks](https://www.dropbox.com/s/1ep5ix4hd8g5jln/databricks1.png?raw=1)
 
 2. Once created fill out a new Azure Databricks form
-1. > a. Select Subscription
-1. > b. Select an existing Resource Group or create a new one
-1. > c. Enter a name for your Azure DataBricks Workspace
-1. > d. Select Location that is as close to business locations as possible
-1. > e. Click Review & Create
-1. > f. Click Create to finalize the creation of the Azure Databricks service
+> * Select Subscription
+> * Select an existing Resource Group or create a new one
+> * Enter a name for your Azure DataBricks Workspace
+> * Select Location that is as close to business locations as possible
+> * Click Review & Create
+> * Click Create to finalize the creation of the Azure Databricks service
+
+3. In the new Azure Databricks service, copy URL field and paste into Databricks URL field in NASH Settings window.
+
+![Databricks URL](https://www.dropbox.com/s/5gu4fa145x0k9x2/databricks2.png?raw=1)
+
+4. Click **Launch Workspace** to launch the Databricks portal
+
+![Launch Workspace](https://www.dropbox.com/s/zh7xo86m2dpwjkf/databricks2.5.png?raw=1)
+
+5. Within Azure Databricks portal, go to **Admin Console** and enable Container Services if disabled.
+
+![Launch Workspace](https://www.dropbox.com/s/31bh5vm8ywazucv/databricks3.png?raw=1)
+
+6. Within the Azure Databricks portal, navigate to **Clusters ** menu uption and select **New Cluster** and accept all of the default options except for:
+> * Enter a specific name for your cluster
+> * Select **Databricks Runtime Version 6.4** (_This is Critical_)
+> * Select the **Terminate After __ minutes of inactivity** checkbox and provide a duration in minutes to terminate the cluster when the cluster is not being used.
+
+7. In the NASH Databricks Settings Window, enter **Port 15001**.
+* The current port identifier can be found in the _Dataricks Connection_ documentation. View [this](https://docs.databricks.com/dev-tools/databricks-connect.html)page for additional information.
+
+![Port](https://www.dropbox.com/s/k5qqp3zbbe0ccwf/databricks4.png?raw=1)
+
+8. Within the Azure Databricks Portal open the created **Cluster**. The URL for this specific page contains the **Org ID** and **Cluster ID** that need to be entered into the Databricks Settings Window in NASH.
+> * **Org ID **is everything between the '_=_' and '_#_'
+> * **Cluster ID **is everything betwee '_clusters/_' and '_configurations_'
+
+![IDs](https://www.dropbox.com/s/zth0xa5mnzr8ft1/databricks5.png?raw=1)
+
+9. Generate an **Access Token** in the Azure Databricks Portal. View [this](https://docs.databricks.com/dev-tools/api/latest/authentication.html#generate-a-personal-access-token)article for additional information on Access Token generation.
+> * Copy the generated token and store in a secure location
+> * Past token to the API token filed in the Databricks Settings Window in NASH.
 
 
 
