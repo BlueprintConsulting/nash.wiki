@@ -25,7 +25,7 @@ From here, you will see the **_workspace wizard_**, which allows you to create n
 * Batch Size- definition and why analyst might want to modify
 * Human Time-to-scale (in seconds) - definition and why analyst might want to modify
 
-Step 3: Manage Workspaces
+## Step 3: Manage Workspaces
 As mentioned previously, defined workspaces can be managed from the first window of the **_Workspace Wizard_**.
 Here, you can view a complete list of your workspaces, by name, storage location and a timestamp of when they were last updated. Within this view you also have the ability to edit workspace parameters and/or delete the workspace all together.
 
