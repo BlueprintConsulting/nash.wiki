@@ -15,8 +15,8 @@ To create your first workspace you must click on the **_Workspaces_** button in 
 From here, you will see the **_workspace wizard_**, which allows you to create new workspaces and manage existing ones.
 * Select **_Create New Workspace_**
 * Name your new workspace (Typically your workspace name will align to either the project you are working on or the video asset you are analyzing)
-* Next you will need to select the file button to upload your video of choice.
-* Once you have identified which video to upload, you may choose to use the default options for the **_Pre and Post-process Settings_** and select the **_Next_** button to move on and define the **_Behavior Configuration_** for your video.
+* Next you will need to click the file button to select your video. For more information about how NASH stores videos and how to upload videos to NASH video storage, check out [this tutorial](https://github.com/BlueprintConsulting/nash/wiki/Video-Storage-Basics).
+* Once you have selected your video, you may choose to use the default options for the **_Pre and Post-process Settings_** and select the **_Next_** button to move on and define the **_Behavior Configuration_** for your video.
 * Press **_Save_** and you will be taken back to the Analyst Console, while your video processes for analysis.
 
 ![Workspace Wizard](https://www.dropbox.com/s/x6qzbbznjcupgg8/workspace2.95.png?raw=1)
