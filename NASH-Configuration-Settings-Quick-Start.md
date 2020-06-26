@@ -99,6 +99,32 @@ Azure Databricks allows for efficient video processing within NASH.
 > * Past token to the API token filed in the Databricks Settings Window in NASH.
 
 
+## Step 3: Setting up Azure Active Directory Single Sign On
+1. Register an application with Azure AD (portal.azure.com)
+* Go to App Registrations and click “+New registration”
+* Define Name and specify who has access to the application. Setting access to internal vs outside users 
+* After setting up the registration information. The user will need the Application (client) ID and Directory (tenant) IDs from the app registration Overview details.
+2. Nash Settings Configuration
+* Go into the Nash application (add URL here) and click the gear to configure settings.
+* Once IDs from previous step have been created add them into the Azure AD inputs on the Settings UI in the Nash application.
+* The user will have to update the Directory ID, Application ID and Client Secret
+3. Authentication Settings (in Azure portal)
+* This is important since this enables the webflow throughout the Nash application
+* The Redirect URI will be needed.
+> * Use the Nash URL and add “login/oauth2/code/azure” to create the Redirect URI
+> * A logout URL is also required. Take same Nash URL and add “/nash/providerLogout”
+* Enable access tokens and ID tokens
+* Set access for within or without the subscriptions
+> * Nash does not support interactive flows so keep set to “No”
+* Certificates and Secrets
+> * Once new client secret is created have the ID stored in the Settings configurations in Nash application.
+* API Permissions
+> * Keep at default permissions is ok
+* Owners
+> * Confirm right personnel for usage of the application
+* Login as Admin in Nash – just for me and Olga?
+> * After deployment of Nash application and AD subscription, the user will have to login as a Admin.
+
 
 
 
