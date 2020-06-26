@@ -115,15 +115,15 @@ Azure Databricks allows for efficient video processing within NASH.
 > * A logout URL is also required. Take same Nash URL and add “/nash/providerLogout”
 * Enable access tokens and ID tokens
 * Set access for within or without the subscriptions
-> * Nash does not support interactive flows so keep set to “No”
-* Certificates and Secrets
-> * Once new client secret is created have the ID stored in the Settings configurations in Nash application.
-* API Permissions
-> * Keep at default permissions is ok
-* Owners
-> * Confirm right personnel for usage of the application
-* Login as Admin in Nash – just for me and Olga?
-> * After deployment of Nash application and AD subscription, the user will have to login as a Admin.
+* Nash does not support interactive flows so keep set to “No”
+5. Certificates and Secrets
+* Once new client secret is created have the ID stored in the Settings configurations in Nash application.
+6. API Permissions
+* Keep at default permissions is ok
+7. Owners
+* Confirm right personnel for usage of the application
+8. Login as Admin in Nash
+* After deployment of Nash application and AD subscription, the user will have to login as a Admin.
 
 
 
