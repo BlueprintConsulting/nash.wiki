@@ -10,4 +10,4 @@ Key Benefits:
 * With a configurable cloud-based CPU and GPU processing pipeline, reduce video asset processing timelines to incorporate insights into analysis work streams in a fraction of the time compared to traditional on-premise infrastructure.
 
 # Getting Started
-To get started with NASH, choose one of the tutorials to the right.
+To get started with NASH, choose start with the [tutorial on how to setup a new workspace](https://github.com/BlueprintConsulting/nash/wiki/Set-up-a-new-NASH-workspace). Or select one of the other tutorials on the right.
